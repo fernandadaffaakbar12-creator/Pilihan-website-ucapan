@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Website Ucapan Ulang Tahun — 7 Tema &amp; Pricelist</title>
+  <meta name="description"
+    content="Katalog resmi jasa pembuatan website ucapan ulang tahun. Coba langsung 7 tema interaktif lengkap dengan PIN/PW dan pricelist mulai 25K (1 minggu) hingga 45K (selamanya).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Katalog Ucapan Ulang Tahun">
+        <span class="brand-name">katalog website ucapan.</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-tag">birthday</span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav"
+        aria-label="Buka menu navigasi">
+        <span>Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="#katalog">Koleksi</a>
+        <a href="#preview">Live Preview</a>
+        <a href="#pricelist">Pricelist</a>
+        <a href="#format-chat" class="nav-cta">Format Chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="hero-eyebrow-rule" aria-hidden="true"></span>
+            <span>By Sangkara Digital Studio</span>
+          </p>
+          <h1 class="hero-title">
+            Website ucapan birthday, dibuat <em>personal</em> untuk hari&nbsp;spesialnya.
+          </h1>
+          <div class="hero-actions">
+            <a href="#katalog" class="btn btn-primary btn-cta-glow hero-cta">
+              <span>Lihat 7 tema</span>
+              <span class="cta-arrow" aria-hidden="true">&darr;</span>
+            </a>
+            <a href="#pricelist" class="hero-link">
+              <span class="hero-link-text">Cek pricelist</span>
+              <span class="hero-link-meta">25K / 45K</span>
+            </a>
+          </div>
+          <dl class="hero-ledger" aria-label="Ringkasan layanan">
+            <div>
+              <dt>07</dt>
+              <dd>Pilihan tema</dd>
+            </div>
+            <div>
+              <dt>25K</dt>
+              <dd>Aktif 1 minggu</dd>
+            </div>
+            <div>
+              <dt>45K</dt>
+              <dd>Aktif selamanya</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-wrap hero-phone-wrap">
+            <div class="phone-device hero-phone" id="hero-phone" aria-label="Pratinjau tema unggulan">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen" id="hero-screen"></div>
+            </div>
+            <div class="hero-phone-caption">
+              <div class="caption-meta">
+                <span class="mono" id="hero-index">01 / 07</span>
+                <span class="caption-title" id="hero-theme-name">TEMA BASIC</span>
+              </div>
+              <div class="caption-controls">
+                <button type="button" class="hero-live-trigger" id="hero-live-btn">Coba live</button>
+                <div class="dot-nav" id="hero-dots" role="tablist" aria-label="Ganti pratinjau tema"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- § 01 Koleksi Tema -->
+    <section class="section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">&sect; 01 &mdash; Koleksi Tema</p>
+            <h2 class="section-title">Pilih tampilan.</h2>
+          </div>
+          <p class="section-note">
+            Semua contoh di bawah adalah website asli yang bisa dicoba langsung. Salin kode PIN/PW-nya, lalu tekan
+            <strong>Coba live</strong> atau buka tautannya.
+          </p>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- § 02 Interactive Live Preview Stage -->
+    <section class="section section-sand" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">&sect; 02 &mdash; Uji Coba Langsung</p>
+            <h2 class="section-title">Coba website <em>aslinya</em> di sini.</h2>
+          </div>
+          <p class="section-note">
+            Preview live dimuat hanya saat kamu menekan tombolnya supaya suara musik latar tiap tema tidak saling
+            bertabrakan.
+          </p>
+        </div>
+
+        <div class="studio-layout">
+          <div class="studio-sidebar">
+            <ul class="theme-ledger" id="theme-ledger" role="listbox" aria-label="Daftar tema untuk preview live"></ul>
+
+            <div class="studio-detail" id="studio-detail">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <div class="studio-stage">
+            <div class="phone-device studio-phone">
+              <div class="phone-topbar">
+                <span class="mono phone-time">19:51</span>
+                <span class="phone-url mono" id="studio-domain">vercel.app</span>
+                <button type="button" class="phone-reload" id="studio-reload" title="Muat ulang preview" hidden
+                  aria-label="Muat ulang preview live">&#x21bb;</button>
+              </div>
+              <div class="studio-screen" id="studio-screen">
+                <!-- Static preview or lazy live iframe -->
+              </div>
+            </div>
+            <div class="studio-bar" id="studio-bar">
+              <!-- Controls rendered by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- § 03 Pricelist -->
+    <section class="section" id="pricelist">
+      <div class="container">
+        <div class="section-head pricelist-head">
+          <div>
+            <p class="eyebrow">&sect; 03 &mdash; Pricelist</p>
+            <h2 class="section-title">Harga jelas, tanpa biaya tambahan tersembunyi.</h2>
+          </div>
+          <p class="section-note quote-lead">
+            &ldquo;Hallo kaa, berikut untuk pricelist jasa buat website&nbsp;nya:&rdquo;
+          </p>
+        </div>
+
+        <div class="rate-ledger">
+          <article class="rate-col" data-package="25K">
+            <div class="rate-top">
+              <span class="mono rate-code">Paket Cinta-Cintaan</span>
+              <span class="mono rate-tag">7 hari</span>
+            </div>
+            <div class="rate-price-row">
+              <span class="rate-price">25K</span>
+              <span class="rate-unit">(untuk masa aktif 1 minggu).</span>
+            </div>
+            <p class="rate-desc">
+              Pas buat kejutan singkat di hari ulang tahun tanpa perlu menyimpan tautannya jangka panjang.
+            </p>
+            <p class="mono rate-list-label">Keuntungan</p>
+            <ul class="rate-list">
+              <li>Bebas pilih 1 dari 7 tema ultah di katalog</li>
+              <li>Custom nama, pesan, foto &amp; lagu website</li>
+              <li>Custom PIN & clue pin sesuai request</li>
+              <li>Link aktif selama 1 minggu penuh</li>
+            </ul>
+            <div class="rate-example-box">
+              <span class="mono rate-example-label">Contoh link</span>
+              <a class="mono rate-example-link" href="https://birthdaygifttemabasic-1minggu.vercel.app/" target="_blank"
+                rel="noopener noreferrer">birthdaygifttemabasic-1minggu.vercel.app &nearr;</a>
+            </div>
+            <button type="button" class="btn btn-outline select-package-btn" data-pkg-id="1w">Pilih paket 25K</button>
+          </article>
+
+          <article class="rate-col rate-col-featured" data-package="45K">
+            <div class="rate-top">
+              <span class="mono rate-code">Paket Cinta Beneran</span>
+              <span class="mono rate-tag rate-tag-seal">Tanpa batas waktu</span>
+            </div>
+            <div class="rate-price-row">
+              <span class="rate-price">45K</span>
+              <span class="rate-unit">(untuk masa aktif selamanya).</span>
+            </div>
+            <p class="rate-desc">
+              Cocok untuk hadiah kenangan yang bisa dibuka kembali kapan saja di ulang tahun berikutnya.
+            </p>
+            <p class="mono rate-list-label">Keuntungan</p>
+            <ul class="rate-list">
+              <li>Bebas pilih 1 dari 7 tema ultah di katalog</li>
+              <li>Custom nama, pesan, foto &amp; lagu website</li>
+              <li>Custom PIN & clue pin sesuai request</li>
+              <li>Link aktif selamanya &amp; bisa disimpan terus</li>
+              <li class="rate-perk-highlight">Nama pacar tercantum di link</li>
+            </ul>
+            <div class="rate-example-box rate-example-featured">
+              <span class="mono rate-example-label">Contoh custom link</span>
+              <a class="mono rate-example-link" href="https://birthdaygiftformylove-vionakhurotun.vercel.app/"
+                target="_blank" rel="noopener noreferrer">birthdaygiftformylove-vionakhurotun.vercel.app &nearr;</a>
+            </div>
+            <button type="button" class="btn btn-primary btn-cta-glow select-package-btn" data-pkg-id="forever">Pilih
+              paket
+              45K</button>
+          </article>
+        </div>
+
+        <p class="pricelist-footnote">
+          Sementara baru tersedia untuk ucapan ulang tahun. Kalau ingin menanyakan ketersediaan slot atau penyesuaian
+          isi, silakan kirim pesan dengan format di bawah.
+        </p>
+      </div>
+    </section>
+
+    <!-- § 04 Format Order & Draft Pesanan -->
+    <section class="section section-sand" id="format-chat">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">&sect; 04 &mdash; Format Order</p>
+            <h2 class="section-title">Salin format order atau susun pesanan.</h2>
+          </div>
+          <p class="section-note">
+            Format order otomatis menyesuaikan masa aktif yang dipilih di Draft Pesanan (25K untuk 1 minggu atau 45K
+            untuk selamanya).
+          </p>
+        </div>
+
+        <div class="format-grid">
+          <div class="slip">
+            <div class="slip-head">
+              <span class="mono" id="order-format-label">FORMAT ORDER &middot; 1 MINGGU</span>
+              <button type="button" class="btn btn-small btn-outline" id="copy-full-format">Salin format order</button>
+            </div>
+            <pre class="slip-pre" id="full-format-text"></pre>
+          </div>
+
+          <div class="slip slip-order">
+            <div class="slip-head">
+              <span class="mono">DRAFT PESANAN</span>
+              <span class="mono slip-hint">otomatis diperbarui</span>
+            </div>
+
+            <div class="order-controls">
+              <label class="field">
+                <span class="field-label">Pilih tema</span>
+                <select id="order-theme" class="field-select"></select>
+              </label>
+
+              <fieldset class="field">
+                <legend class="field-label">Pilih masa aktif</legend>
+                <div class="pkg-toggle">
+                  <label class="pkg-option">
+                    <input type="radio" name="order-pkg" value="1w" checked>
+                    <span><strong>25K</strong> &middot; 1 minggu</span>
+                  </label>
+                  <label class="pkg-option">
+                    <input type="radio" name="order-pkg" value="forever">
+                    <span><strong>45K</strong> &middot; Selamanya</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="order-preview-box">
+              <p class="order-preview-text" id="order-message-text"></p>
+            </div>
+
+            <div class="order-actions">
+              <a class="btn btn-primary btn-cta-glow" id="wa-order-link" href="https://wa.me/628139307031"
+                target="_blank" rel="noopener noreferrer">Kirim pesan ke mimin &nearr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-name footer-brand">katalog ucapan.</span>
+        <span class="mono footer-meta">Edisi ulang tahun &middot; 07 tema demo</span>
+      </div>
+      <div class="footer-links">
+        <a href="#katalog">Koleksi</a>
+        <a href="#preview">Live Preview</a>
+        <a href="#pricelist">Pricelist</a>
+        <a href="#top">Ke atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Mobile bottom quick-navigation dock (hidden on desktop) -->
+  <nav class="mobile-dock" id="mobile-dock" aria-label="Navigasi cepat mobile">
+    <a href="#katalog" data-dock-target="katalog">Tema</a>
+    <a href="#preview" data-dock-target="preview">Preview</a>
+    <a href="#pricelist" data-dock-target="pricelist">Harga</a>
+    <a href="#format-chat" data-dock-target="format-chat">Order</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
